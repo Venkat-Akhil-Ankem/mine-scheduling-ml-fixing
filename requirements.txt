@@ -1,0 +1,14 @@
+# Core optimization
+gurobipy>=10.0           # Gurobi Python API (requires Gurobi license)
+
+# Data and ML
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.11
+
+# Visualization
+matplotlib>=3.7
+
+# Utilities
+tqdm>=4.65
