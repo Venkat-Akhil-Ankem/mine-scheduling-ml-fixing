@@ -145,7 +145,6 @@ python -m experiments.benchmark \
 | ML-Fixed (conf=0.90) | — | — | — | — |
 | ML-Fixed (conf=0.95) | — | — | — | — |
 
-*Fill in after running the benchmark on your machine.*
 
 ---
 
